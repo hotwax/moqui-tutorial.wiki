@@ -16,4 +16,4 @@ The component contains below files and folders
 
 **4. build.gradle**
 
-   This is a sample build.gradle file with the MySQL JDBC dependency added.
+   This is a sample build.gradle file with the MySQL JDBC dependency added. This is needed to configure mysql as the database to run with Moqui.
