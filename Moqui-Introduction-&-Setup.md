@@ -18,7 +18,9 @@
 ## Introduction to Moqui Framework
 
 1. Go to https://www.moqui.org/docs/framework/Introduction to get an understanding of the Moqui Framework.
-1. Go to https://www.moqui.org/m/docs/framework/Run+and+Deploy to get detailed instructions on how to install and set-up Moqui framework. The section “Framework Setup for Development” also describes the same in easy steps.
+1. Go to https://www.moqui.org/m/docs/framework/Run+and+Deploy to get detailed instructions on how to install and set-up Moqui framework. 
+   
+   The section “Framework Setup for Development” also describes the same in easy steps.
 
 ## Framework Setup for Development
 
