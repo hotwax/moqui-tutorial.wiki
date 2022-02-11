@@ -8,7 +8,7 @@
     Go to https://git-scm.com/book/en/v2/Getting-Started-Installing-Git to see installation instructions.
 1. The Java version should be java 8 or higher. Check java version of your machine.
    
-   java -version
+   `java -version`
 1. Use MySQL version 5.7.x. Please check the MySQL version in your machine.
 1. You should know how to navigate to file directories on your machine via the terminal window, if you are on Linux/Mac. 
 1. Learn to use Postman for testing the APIs. 
@@ -30,26 +30,27 @@ https://youtu.be/Q2ZM4BcVoC
 1. Go to ~/sandbox (or create the development directory)
 1. Clone the Moqui framework repository
 
-   git clone -b master https://github.com/hotwax/moqui-framework.git
+   `git clone -b master https://github.com/hotwax/moqui-framework.git`
 
 1. Go to moqui-framework directory, add the runtime component
 
-   cd moqui-framework
+   `cd moqui-framework`
 
-   git clone -b master https://github.com/hotwax/moqui-runtime.git runtime
+   `git clone -b master https://github.com/hotwax/moqui-runtime.git runtime`
 
 1. Go to moqui-framework/runtime/component, clone the below required component.
 
-   git clone -b master https://github.com/hotwax/mantle.git
+   `git clone -b master https://github.com/hotwax/mantle.git`
 
 1. Fork the below repository 
 
-   https://github.com/hotwax/moqui-tutorial.git
+   `https://github.com/hotwax/moqui-tutorial.git`
   
 1. Clone the repository that you forked above.
 
 1. Run the application from the moqui-framework directory.
-   ./gradlew run
+   
+   `./gradlew run`
 
    **Note:** Ignore the warnings and errors in the console for Moqui connecting to ElasticSearch.
 
@@ -83,13 +84,13 @@ Configure the xsd files for the Entity Definition, Service Definition and Servic
 
    You can check the dependency in the build.gradle file, added as below.
 
-   runtime 'mysql:mysql-connector-java:5.1.47'
+   `runtime 'mysql:mysql-connector-java:5.1.47'`
 
 1. Create Database 
     
    Create a database using the following command:
     
-   CREATE DATABASE moqui CHARACTER SET utf8
+   `CREATE DATABASE moqui CHARACTER SET utf8`
 
 1. Update the Mysql configuration
  
@@ -108,4 +109,4 @@ Configure the xsd files for the Entity Definition, Service Definition and Servic
 
 1. Go to the moqui framework directory  and run the command to load data. 
 
-   ./gradlew load
+   `./gradlew load`
