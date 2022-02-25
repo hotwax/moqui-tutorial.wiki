@@ -97,9 +97,9 @@ Configure the xsd files for the Entity Definition, Service Definition and Servic
  
    For Development:
   
-  * Update the runtime/conf/MoquiDevConf.xml and add the mysql database name, your user and password detail 
+  * Update the runtime/conf/MoquiDevConf.xml and add the mysql database name, your user, and password detail 
 
-    > <default-property name="entity_ds_db_conf" value="mysql"/>
+>     <default-property name="entity_ds_db_conf" value="mysql"/>
 >     <default-property name="entity_ds_host" value="127.0.0.1"/>
 >     <default-property name="entity_ds_database" value="moqui"/>
 >     <default-property name="entity_ds_user" value="moqui"/>
@@ -108,6 +108,6 @@ Configure the xsd files for the Entity Definition, Service Definition and Servic
 
 # Data Load
 
-1. Go to the moqui framework directory  and run the command to load data. 
+1. Go to the moqui framework directory and run the command to load data. 
 
    `./gradlew load`
